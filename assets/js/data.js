@@ -33,7 +33,7 @@ window.SITE = {
     ],
     // Links at the bottom of the left panel. A link with an empty url is not shown.
     links: [
-      { label: "Resume", url: "https://drive.google.com/file/d/1DN7MccPwuS0sApVZWqqIanQEXpoq_Yx_/view?usp=sharing" },
+      { label: "Resume", url: "https://drive.google.com/drive/folders/1b8qOnwC0EY3ydY68Qzlq5Dq9V2tsmzDQ?usp=sharing" },
       { label: "LinkedIn", url: "https://www.linkedin.com/in/shrishti-/" },
       { label: "Email", url: "mailto:shrishtichavan6@gmail.com" }
     ],
