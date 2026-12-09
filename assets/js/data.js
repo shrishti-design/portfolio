@@ -132,9 +132,9 @@ SITE.projects = [
     "title": "EQ8 Earbuds",
     "category": "Product video",
     "discipline": "Motion",
-    "year": "2021",
-    "cover": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/1342d4116751961.60685cf51e808.png",
-    "ratio": "16/9",
+    "year": "2023",
+    "cover": "assets/media/covers/cover-eq8.webp",
+    "ratio": "4/3",
     "video": null
   },
   {
