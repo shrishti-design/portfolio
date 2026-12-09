@@ -228,6 +228,7 @@ html.lb-open { overflow: hidden; }
 .b-cap--label-top .cap { flex-direction: column-reverse; display: flex; }
 .b-cap--label-top figcaption { margin: 0 0 8px; color: var(--muted); }
 .b-cap--center figcaption { color: var(--muted); }
+.b-cap--mid { align-items: center; }
 
 .next { display: grid; grid-template-columns: 96px 1fr auto; align-items: center; gap: 16px; margin: clamp(72px, 10cqw, 160px) var(--pad) 0; padding: 14px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .next-image { width: 96px; aspect-ratio: 1; overflow: hidden; border-radius: 2px; background: var(--surface); }

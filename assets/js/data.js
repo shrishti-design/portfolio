@@ -128,6 +128,16 @@ SITE.projects = [
     "video": null
   },
   {
+    "slug": "eq8",
+    "title": "EQ8 Earbuds",
+    "category": "Product video",
+    "discipline": "Motion",
+    "year": "2021",
+    "cover": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/1342d4116751961.60685cf51e808.png",
+    "ratio": "16/9",
+    "video": null
+  },
+  {
     "slug": "thaalkaathi",
     "title": "Thaalkaathi",
     "category": "Documentary",
@@ -155,6 +165,16 @@ SITE.projects = [
     "year": "2020",
     "cover": "assets/media/covers/cover-astronera.webp",
     "ratio": "5/4",
+    "video": null
+  },
+  {
+    "slug": "logos",
+    "title": "Logo Designs",
+    "category": "Logo design",
+    "discipline": "Brand",
+    "year": "2020",
+    "cover": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/0031e697748897.5eccb2f5f349d.png",
+    "ratio": "1/1",
     "video": null
   }
 ];
