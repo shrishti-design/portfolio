@@ -88,13 +88,13 @@ SITE.projects = [
     "video": null
   },
   {
-    "slug": "3d-typography",
-    "title": "3D Typography",
-    "category": "3D typography",
-    "discipline": "Personal",
+    "slug": "eq8",
+    "title": "EQ8 Earbuds",
+    "category": "Product video",
+    "discipline": "Motion",
     "year": "2024",
-    "cover": "assets/media/covers/cover-3d-typography.webp",
-    "ratio": "1/1",
+    "cover": "assets/media/covers/cover-eq8.webp",
+    "ratio": "4/3",
     "video": null
   },
   {
@@ -128,13 +128,13 @@ SITE.projects = [
     "video": null
   },
   {
-    "slug": "eq8",
-    "title": "EQ8 Earbuds",
-    "category": "Product video",
-    "discipline": "Motion",
+    "slug": "3d-typography",
+    "title": "3D Typography",
+    "category": "3D typography",
+    "discipline": "Personal",
     "year": "2023",
-    "cover": "assets/media/covers/cover-eq8.webp",
-    "ratio": "4/3",
+    "cover": "assets/media/covers/cover-3d-typography.webp",
+    "ratio": "1/1",
     "video": null
   },
   {
